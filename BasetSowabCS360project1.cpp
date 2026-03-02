@@ -1,4 +1,4 @@
-// Baset Sowab CS 360 Project 1
+// Baset Sowab CS 
 // Frequency Analysis
 #include <iostream>
 #include <string>
