@@ -1,4 +1,4 @@
-// Baset Sowab CS 
+// Baset Sowab 
 // Frequency Analysis
 #include <iostream>
 #include <string>
